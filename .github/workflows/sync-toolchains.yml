@@ -26,6 +26,8 @@ jobs:
           - zenoh
           - zenoh-c
           - zenoh-python
+          - zenoh-flat
+          - zenoh-flat-jni
           - zenoh-java
           - zenoh-kotlin
           - zenoh-plugin-dds
